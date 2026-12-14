@@ -1,0 +1,9 @@
+.superpowers
+.playwright-mcp
+.vercel
+*.png
+docs/superpowers
+public/images
+public/models
+public/audio
+scripts

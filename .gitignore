@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.superpowers
+.vercel
+.playwright-mcp
+.env
+.env.*
+!.env.example
+public/images
+public/models
+public/audio
+/*.png
+*.log
